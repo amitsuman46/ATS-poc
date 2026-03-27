@@ -22,7 +22,7 @@ export default function CreateJobPage() {
     setLoading(true);
     setError('');
     try {
-      await axios.post(`${API_BASE_URL}/jobs/', formData);
+      await axios.post(`${API_BASE_URL}/jobs/`, formData);
       navigate('/');
     } catch (err) {
       setError('Failed to create job. Make sure the backend is running.');

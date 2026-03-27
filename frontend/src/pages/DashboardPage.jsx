@@ -10,7 +10,7 @@ export default function DashboardPage() {
 
   useEffect(() => {
     // In a real app we'd fetch from env variable, hardcoding port 8000 for local demo
-    axios.get(`${API_BASE_URL}/jobs/')
+    axios.get(`${API_BASE_URL}/jobs/`)
       .then(res => {
         setJobs(res.data);
         setLoading(false);
